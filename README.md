@@ -1,0 +1,1 @@
+# azure-compute-manage-vm
